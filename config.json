@@ -5,8 +5,8 @@
   "action_type": "docker",
   "upstream": {
     "repository": "simple-elf/allure-report-action",
-    "synced_tag": "v1.13",
-    "synced_commit": "53ebb757a2097edc77c53ecef4d454fc2f2f774c",
+    "synced_tag": "v1.15",
+    "synced_commit": "385367cde61ac68c2568a117f7579f7f148dc459",
     "archived": false
   }
 }
